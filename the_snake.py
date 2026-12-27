@@ -212,7 +212,5 @@ def main():
         # Обновление экрана:
         pygame.display.update()
 
-
 if __name__ == '__main__':
     main()
-    
